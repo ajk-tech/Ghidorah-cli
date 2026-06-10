@@ -1,0 +1,29 @@
+model:
+  path: "./models/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+  threads: 4
+  context_size: 4096
+  gpu_layers: 0
+  temperature: 0.2
+  top_p: 0.9
+  max_tokens: 512
+  repeat_penalty: 1.1
+
+agent:
+  max_iterations: 25
+  safety_mode: "interactive"  # safe | interactive | full-auto
+  workspace: "./workspace"
+  approved_targets: []
+
+memory:
+  short_term_limit: 50
+  session_dir: "./memory/sessions"
+  long_term_file: "./memory/long_term.json"
+
+logging:
+  dir: "./logs"
+  level: "INFO"
+  json_logs: true
+
+plugins:
+  dir: "./plugins"
+  enabled: true

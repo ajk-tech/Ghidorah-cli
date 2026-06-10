@@ -1,0 +1,23 @@
+{
+  "session_id": "306292c4-2aa4-48de-8da8-5e4e76b38ce5",
+  "created_at": "2026-06-09T21:04:34.707054+00:00",
+  "saved_at": "2026-06-09T21:04:43.938771+00:00",
+  "messages": [
+    {
+      "role": "user",
+      "content": "nmap scan 148.113.9.2 for all open ports",
+      "timestamp": "2026-06-09T21:04:34.708202+00:00",
+      "tool_name": null,
+      "metadata": {}
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n  \"tool\": \"nmap\",\n  \"action\": \"scan\",\n  \"arguments\": {\n    \"port_range\": \"[8080, 443]\", // Assuming the target is running on port 80 (HTTP) and 443 (HTTPS)\n    \"verbose\": false,\n    \"host\": \"148.113.9.2\"\n  }\n}\n```",
+      "timestamp": "2026-06-09T21:04:43.938580+00:00",
+      "tool_name": null,
+      "metadata": {}
+    }
+  ],
+  "observations": [],
+  "task_history": []
+}

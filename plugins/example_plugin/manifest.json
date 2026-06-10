@@ -1,0 +1,7 @@
+{
+  "name": "example_plugin",
+  "version": "1.0.0",
+  "description": "Example plugin demonstrating the plugin system",
+  "author": "Ghidorah",
+  "enabled": false
+}
